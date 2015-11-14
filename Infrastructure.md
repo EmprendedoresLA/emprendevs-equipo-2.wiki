@@ -1,6 +1,6 @@
 #Infrastructure
 
-## How to install CoreOS on Xenserver
+### How to install CoreOS on Xenserver
 
 Download CoreOS stable iso
 ```
