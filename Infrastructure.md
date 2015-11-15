@@ -6,6 +6,10 @@ Download CoreOS stable iso
 ```
 wget http://stable.release.core-os.net/amd64-usr/current/coreos_production_iso_image.iso
 ```
+After CoreOS boot execute
+```
+sudo coreos-install -d /dev/xvda -o xen -C stable -c cloud-config.yml
+```
 
 
 ### How to run docker nginx:naxsi container
